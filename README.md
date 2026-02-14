@@ -176,6 +176,8 @@ The best performing models were saved and integrated into the app.
 
 ## 👤 Author
 
+**Yatender**
+GitHub: [https://github.com/Yatender-zoro](https://github.com/Yatender-zoro)
 **Sarthak**
 GitHub: [https://github.com/srthk-13](https://github.com/srthk-13)
 
